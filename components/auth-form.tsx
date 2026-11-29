@@ -115,8 +115,8 @@ export function AuthForm({ mode }: AuthFormProps) {
 
         <BrandLogo dark />
 
-        <div className="relative z-10 space-y-6">
-          <div className="space-y-3">
+        <div className="relative z-10 mx-auto mt-14 mb-auto max-w-md space-y-6 text-center">
+          <div className="flex flex-col items-center space-y-3">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/12 bg-white/[0.06] px-3 py-1 text-xs font-medium text-indigo-300">
               <TrendingUp className="size-3.5" />
               Kiểm soát tài chính thông minh
