@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
-  Check,
   Eye,
   EyeOff,
   Lock,
@@ -130,56 +129,6 @@ export function AuthForm({ mode }: AuthFormProps) {
               và lưu tiến độ Wishlist theo thời gian thực.
             </p>
           </div>
-
-          {/* Thẻ xem trước giao diện */}
-          <div className="fp-virtual-card relative overflow-hidden rounded-2xl p-5 text-white shadow-2xl">
-            <div
-              aria-hidden="true"
-              className="absolute -top-10 -right-10 size-36 rounded-full bg-white/10"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute -right-4 -bottom-12 size-28 rounded-full bg-white/10"
-            />
-            <div className="relative flex items-center justify-between text-xs font-medium text-indigo-100">
-              <span>Tổng quan tài khoản</span>
-              <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-[11px] font-semibold">
-                +12.8% tháng này
-              </span>
-            </div>
-            <p className="relative mt-3 font-mono text-2xl font-bold tracking-tight tabular-nums">
-              25.400.000 ₫
-            </p>
-            <div className="relative mt-5 grid grid-cols-3 gap-2 rounded-xl bg-black/15 p-2.5 text-xs">
-              <div>
-                <p className="text-indigo-100/80">Thu nhập</p>
-                <p className="mt-0.5 font-mono font-semibold">+18,5tr</p>
-              </div>
-              <div>
-                <p className="text-indigo-100/80">Chi tiêu</p>
-                <p className="mt-0.5 font-mono font-semibold">-6,2tr</p>
-              </div>
-              <div>
-                <p className="text-indigo-100/80">Ngân sách</p>
-                <p className="mt-0.5 font-semibold text-emerald-300">An toàn</p>
-              </div>
-            </div>
-          </div>
-
-          <ul className="space-y-2.5 text-sm text-zinc-300">
-            {[
-              "Biểu đồ so sánh thu chi 6 tháng & phân bổ danh mục",
-              "Cảnh báo ngân sách 80% / 100% và giao dịch định kỳ",
-              "Nhập/xuất CSV & gợi ý danh mục bằng AI",
-            ].map((text) => (
-              <li key={text} className="flex items-center gap-2.5">
-                <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-[#5B5CE6]/30 text-indigo-300">
-                  <Check className="size-3" />
-                </span>
-                <span>{text}</span>
-              </li>
-            ))}
-          </ul>
         </div>
 
         <p className="relative z-10 flex items-center gap-2 text-xs text-zinc-400">
