@@ -44,31 +44,31 @@
 ## Checklist tính năng
 
 ### Tính năng cốt lõi
-- [x] Đăng ký / đăng nhập bằng Email + Mật khẩu và GitHub OAuth (Better Auth 1.7)
-- [x] Hiển thị tên người dùng, avatar chữ cái đầu và nút đăng xuất
-- [x] Quản lý giao dịch (CRUD): số tiền VND nguyên dương, mô tả 1–120 ký tự, Thu/Chi, 8 danh mục, ngày
-- [x] Validate đầu vào phía server bằng Zod 4; hiển thị lỗi dưới từng trường và toast thông báo Sonner
-- [x] Phân quyền theo `userId` bằng `requireUser()` ở mọi Page, Server Action và Route Handler (`updateMany`/`deleteMany` kèm `where: { id, userId }`)
-- [x] Route Handler `GET /api/transactions` (trả `401` khi chưa đăng nhập, lọc theo `userId`)
-- [x] Dashboard hiển thị nổi bật Số dư (`Tổng thu − Tổng chi`), biểu đồ tròn chi tiêu tháng hiện tại kèm bảng số liệu thay thế cho trình đọc màn hình (WCAG AA)
-- [x] Lọc giao dịch phía server theo Thời gian (*Tháng này / Tháng trước / Tất cả*), Loại và Danh mục lưu trên URL (`searchParams`)
-- [x] Quản lý Wishlist (CRUD) với thanh tiến độ `0–100%` (số dư âm → `0%`)
-- [x] Thông báo toast mốc tiết kiệm (`50%`, `75%`, `100%`) chống lặp lại và có unit test cho hàm thuần
+- [✅] Đăng ký / đăng nhập bằng Email + Mật khẩu và GitHub OAuth (Better Auth 1.7)
+- [✅] Hiển thị tên người dùng, avatar chữ cái đầu và nút đăng xuất
+- [✅] Quản lý giao dịch (CRUD): số tiền VND nguyên dương, mô tả 1–120 ký tự, Thu/Chi, 8 danh mục, ngày
+- [✅] Validate đầu vào phía server bằng Zod 4; hiển thị lỗi dưới từng trường và toast thông báo Sonner
+- [✅] Phân quyền theo `userId` bằng `requireUser()` ở mọi Page, Server Action và Route Handler (`updateMany`/`deleteMany` kèm `where: { id, userId }`)
+- [✅] Route Handler `GET /api/transactions` (trả `401` khi chưa đăng nhập, lọc theo `userId`)
+- [✅] Dashboard hiển thị nổi bật Số dư (`Tổng thu − Tổng chi`), biểu đồ tròn chi tiêu tháng hiện tại kèm bảng số liệu thay thế cho trình đọc màn hình (WCAG AA)
+- [✅] Lọc giao dịch phía server theo Thời gian (*Tháng này / Tháng trước / Tất cả*), Loại và Danh mục lưu trên URL (`searchParams`)
+- [✅] Quản lý Wishlist (CRUD) với thanh tiến độ `0–100%` (số dư âm → `0%`)
+- [✅] Thông báo toast mốc tiết kiệm (`50%`, `75%`, `100%`) chống lặp lại và có unit test cho hàm thuần
 
 ### Tính năng mở rộng
-- [x] **Ngân sách theo danh mục mỗi tháng:** đặt/sửa/xoá hạn mức và cảnh báo tự động khi chạm `80%` / vượt `100%`
-- [x] **Giao dịch định kỳ hàng tháng:** tự động sinh giao dịch đến hạn (chống sinh trùng bằng ràng buộc duy nhất `recurringId` + `recurringMonth`)
-- [x] **Nhập / Xuất CSV qua Route Handler:** `GET /api/transactions/export` và `POST /api/transactions/import` có kiểm tra định dạng, giới hạn `1 MB` / `500` dòng và chống CSV formula injection
-- [x] **Quy đổi đa tiền tệ (USD/EUR → VND):** lấy tỉ giá từ `open.er-api.com`, cache 1 giờ (`revalidate: 3600`), ghi rõ nguồn và có tỉ giá dự phòng
-- [x] **Mục tiêu tiết kiệm có hạn chót:** tính toán gợi ý số tiền cần để dành mỗi tháng và cảnh báo quá hạn
-- [x] **Báo cáo so sánh các tháng:** biểu đồ cột thu/chi 6 tháng gần nhất kèm phân tích xu hướng và bảng số liệu Accessibility
-- [x] **PWA & Mobile Responsive:** Web App Manifest (`app/manifest.ts`), Service Worker an toàn (`public/sw.js`, không cache API/auth/HTML động), sidebar drawer và giao diện thẻ trên mobile
-- [x] **Gợi ý danh mục tự động bằng Gemini API (Mức 5 – AI Exploration):** Route Handler `POST /api/ai/suggest-category` giữ `GEMINI_API_KEY` ở server, giới hạn `10` lượt/phút/người dùng và tự động che email/dãy số dài trước khi gửi prompt
+- [✅] **Ngân sách theo danh mục mỗi tháng:** đặt/sửa/xoá hạn mức và cảnh báo tự động khi chạm `80%` / vượt `100%`
+- [✅] **Giao dịch định kỳ hàng tháng:** tự động sinh giao dịch đến hạn (chống sinh trùng bằng ràng buộc duy nhất `recurringId` + `recurringMonth`)
+- [✅] **Nhập / Xuất CSV qua Route Handler:** `GET /api/transactions/export` và `POST /api/transactions/import` có kiểm tra định dạng, giới hạn `1 MB` / `500` dòng và chống CSV formula injection
+- [✅] **Quy đổi đa tiền tệ (USD/EUR → VND):** lấy tỉ giá từ `open.er-api.com`, cache 1 giờ (`revalidate: 3600`), ghi rõ nguồn và có tỉ giá dự phòng
+- [✅] **Mục tiêu tiết kiệm có hạn chót:** tính toán gợi ý số tiền cần để dành mỗi tháng và cảnh báo quá hạn
+- [✅] **Báo cáo so sánh các tháng:** biểu đồ cột thu/chi 6 tháng gần nhất kèm phân tích xu hướng và bảng số liệu Accessibility
+- [✅] **PWA & Mobile Responsive:** Web App Manifest (`app/manifest.ts`), Service Worker an toàn (`public/sw.js`, không cache API/auth/HTML động), sidebar drawer và giao diện thẻ trên mobile
+- [✅] **Gợi ý danh mục tự động bằng Gemini API (Mức 5 – AI Exploration):** Route Handler `POST /api/ai/suggest-category` giữ `GEMINI_API_KEY` ở server, giới hạn `10` lượt/phút/người dùng và tự động che email/dãy số dài trước khi gửi prompt
 
 ### Kiểm thử & Quy trình
-- [x] Unit test & Component test bằng Vitest + React Testing Library (`61` tests / `12` file)
-- [x] GitHub Actions CI (`lint`, `typecheck`, `vitest run`, `build`)
-- [ ] Playwright E2E *(tính năng khuyến khích, chưa triển khai)*
+- [✅] Unit test & Component test bằng Vitest + React Testing Library (`61` tests / `12` file)
+- [✅] GitHub Actions CI (`lint`, `typecheck`, `vitest run`, `build`)
+- [❌] Playwright E2E *(tính năng khuyến khích, chưa triển khai)*
 
 ---
 
