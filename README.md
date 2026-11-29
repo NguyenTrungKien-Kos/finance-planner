@@ -2,7 +2,7 @@
 
 Ứng dụng web quản lý tài chính cá nhân full-stack giúp theo dõi thu chi theo thời gian thực, trực quan hóa cơ cấu chi tiêu qua biểu đồ, thiết lập ngân sách theo danh mục và theo dõi tiến độ tiết kiệm cho các mục tiêu Wishlist. Dự án được xây dựng cho đồ án cá nhân học phần **Phát triển ứng dụng web (PHY10615 – HK1 2026–2027)**.
 
-- **Link Production (Vercel):** `[ĐIỀN LINK PRODUCTION VERCEL TẠI ĐÂY]` *(ví dụ: `https://finance-planner-xxx.vercel.app`)*
+- **Link Production (Vercel):** https://finance-planner-liart-one.vercel.app
 - **Kho mã nguồn (GitHub):** https://github.com/NguyenTrungKien-Kos/finance-planner
 - **Nhật ký sử dụng AI:** [AI_LOG.md](./AI_LOG.md)
 
@@ -22,14 +22,12 @@
 
 ## Ảnh chụp màn hình (trên Production)
 
-> `[ĐIỀN ẢNH CHỤP MÀN HÌNH TỪ BẢN PRODUCTION VÀO THƯ MỤC docs/screenshots/ VÀ CẬP NHẬT ĐƯỜNG DẪN BÊN DƯỚI]`
-
 | Màn hình | Ảnh minh họa |
 |---|---|
-| Đăng nhập (Email/Password & GitHub OAuth) | `![Đăng nhập](./docs/screenshots/login.png)` |
-| Dashboard tổng quan, KPI & Biểu đồ cột 6 tháng | `![Dashboard](./docs/screenshots/dashboard.png)` |
-| Biểu đồ tròn chi tiêu, Ngân sách & Wishlist | `![Biểu đồ và Ngân sách](./docs/screenshots/analytics-budget-wishlist.png)` |
-| Lịch sử giao dịch, Bộ lọc URL & Giao diện Dark Mode / Mobile | `![Giao dịch và Dark Mode](./docs/screenshots/transactions-mobile.png)` |
+| Đăng nhập (Email/Password & GitHub OAuth) | ![Đăng nhập](./docs/screenshots/login.png) |
+| Dashboard tổng quan, KPI & Biểu đồ cột 6 tháng | ![Dashboard](./docs/screenshots/dashboard.png) |
+| Biểu đồ tròn chi tiêu, Ngân sách & Wishlist | ![Biểu đồ và Ngân sách](./docs/screenshots/analytics-budget-wishlist.png) |
+| Lịch sử giao dịch, Bộ lọc URL & Giao diện Dark Mode / Mobile | ![Giao dịch và Dark Mode](./docs/screenshots/transactions-mobile.png) |
 
 ---
 
