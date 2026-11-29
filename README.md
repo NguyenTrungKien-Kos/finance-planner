@@ -24,10 +24,10 @@
 
 | Màn hình | Ảnh minh họa |
 |---|---|
-| Đăng nhập (Email/Password & GitHub OAuth) | ![Đăng nhập](./docs/screenshots/login.png) |
-| Dashboard tổng quan, KPI & Biểu đồ cột 6 tháng | ![Dashboard](./docs/screenshots/dashboard.png) |
-| Biểu đồ tròn chi tiêu, Ngân sách & Wishlist | ![Biểu đồ và Ngân sách](./docs/screenshots/analytics-budget-wishlist.png) |
-| Lịch sử giao dịch, Bộ lọc URL & Giao diện Dark Mode / Mobile | ![Giao dịch và Dark Mode](./docs/screenshots/transactions-mobile.png) |
+| Đăng nhập (Email/Password & GitHub OAuth) | ![Đăng nhập](./docs/screenshots/finance-planner-login.png) |
+| Dashboard tổng quan, KPI, Biểu đồ 6 tháng & Cơ cấu chi tiêu | ![Dashboard và Phân tích](./docs/screenshots/finance-planner-phantich.png) |
+| Ngân sách theo tháng & Wishlist mục tiêu | ![Ngân sách và Wishlist](./docs/screenshots/finance-planner-ngansach-wishlist.png) |
+| Quy đổi đa tiền tệ, Giao dịch định kỳ & Lịch sử giao dịch (Bộ lọc URL, CSV) | ![Giao dịch định kỳ và Lịch sử](./docs/screenshots/finance-planner-giaodichdinhky.png) |
 
 ---
 
